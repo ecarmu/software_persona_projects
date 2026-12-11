@@ -1,0 +1,140 @@
+{
+  "info": {
+    "name": "TaskFlow — Görev ve Proje Yönetim Sistemi API",
+    "description": "Node.js + Express.js ile geliştirilen TaskFlow REST API test koleksiyonu (CRUD, Filtreleme, Arama, Raporlama).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Görev Ekleme (POST /api/tasks)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Deployment dokümantasyonunu hazırla\",\n  \"description\": \"Sunucu kurulum ve test adımlarını README dosyasına ekle.\",\n  \"project\": \"TaskFlow Core\",\n  \"assignee\": \"arda\",\n  \"priority\": \"high\",\n  \"status\": \"pending\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/tasks",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks"]
+        }
+      }
+    },
+    {
+      "name": "2. Tüm Görevleri Listele (GET /api/tasks)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/api/tasks",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks"]
+        }
+      }
+    },
+    {
+      "name": "3. Görev Detayı Getir (GET /api/tasks/1)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/api/tasks/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks", "1"]
+        }
+      }
+    },
+    {
+      "name": "4. Görev Güncelle (PUT /api/tasks/1)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"completed\",\n  \"priority\": \"medium\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/tasks/1",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks", "1"]
+        }
+      }
+    },
+    {
+      "name": "5. Görev Sil (DELETE /api/tasks/6)",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "{{baseUrl}}/api/tasks/6",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "tasks", "6"]
+        }
+      }
+    },
+    {
+      "name": "6. Filtreleme & Sayfalama (GET /tasks?status=completed&page=1&limit=10)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/tasks?status=completed&page=1&limit=10",
+          "host": ["{{baseUrl}}"],
+          "path": ["tasks"],
+          "query": [
+            { "key": "status", "value": "completed" },
+            { "key": "page", "value": "1" },
+            { "key": "limit", "value": "10" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "7. Anahtar Kelime Arama (GET /tasks/search?keyword=backend)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/tasks/search?keyword=backend",
+          "host": ["{{baseUrl}}"],
+          "path": ["tasks", "search"],
+          "query": [{ "key": "keyword", "value": "backend" }]
+        }
+      }
+    },
+    {
+      "name": "8. Kişiye Göre Listeleme (GET /tasks/assignee/musa)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/tasks/assignee/musa",
+          "host": ["{{baseUrl}}"],
+          "path": ["tasks", "assignee", "musa"]
+        }
+      }
+    },
+    {
+      "name": "9. Genel Rapor Özeti (GET /reports/summary)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/reports/summary",
+          "host": ["{{baseUrl}}"],
+          "path": ["reports", "summary"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# Netlify & logs
+.netlify/
+logs/*.log
+.env
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

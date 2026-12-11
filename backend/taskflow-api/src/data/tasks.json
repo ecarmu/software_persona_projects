@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "title": "API mimarisi ve endpoint tasarımı",
+    "description": "TaskFlow REST API için veri modeli ve route yapısının planlanması.",
+    "project": "TaskFlow Core",
+    "assignee": "arda",
+    "status": "completed",
+    "priority": "high",
+    "createdAt": "2026-12-08T09:00:00.000Z",
+    "updatedAt": "2026-12-09T14:30:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Express.js logger middleware geliştirme",
+    "description": "Tüm HTTP isteklerini method, endpoint ve zaman damgası ile konsola ve log dosyasına kaydet.",
+    "project": "TaskFlow Core",
+    "assignee": "musa",
+    "status": "completed",
+    "priority": "medium",
+    "createdAt": "2026-12-09T10:15:00.000Z",
+    "updatedAt": "2026-12-10T11:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "title": "Görev filtreleme ve arama backend servisi",
+    "description": "Status, priority, assignee ve keyword parametrelerine göre dinamik sorgulama ekle.",
+    "project": "TaskFlow Core",
+    "assignee": "musa",
+    "status": "in_progress",
+    "priority": "high",
+    "createdAt": "2026-12-10T08:45:00.000Z",
+    "updatedAt": "2026-12-11T09:20:00.000Z"
+  },
+  {
+    "id": "4",
+    "title": "Postman test koleksiyonunun hazırlanması",
+    "description": "CRUD ve raporlama uçlarının tamamı için test senaryoları oluştur.",
+    "project": "QA & Test",
+    "assignee": "ayse",
+    "status": "pending",
+    "priority": "medium",
+    "createdAt": "2026-12-10T13:00:00.000Z",
+    "updatedAt": "2026-12-10T13:00:00.000Z"
+  },
+  {
+    "id": "5",
+    "title": "Raporlama endpoint dokümantasyonu",
+    "description": "Tamamlanan ve bekleyen görev özetleri için request/response örneklerini yaz.",
+    "project": "Dokümantasyon",
+    "assignee": "mehmet",
+    "status": "pending",
+    "priority": "low",
+    "createdAt": "2026-12-11T07:30:00.000Z",
+    "updatedAt": "2026-12-11T07:30:00.000Z"
+  }
+]
