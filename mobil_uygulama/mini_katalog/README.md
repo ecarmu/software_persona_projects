@@ -2,6 +2,8 @@
 
 Flutter Günlük Eğitim programı kapsamında geliştirilmiş, **yalnızca Flutter SDK'nın varsayılan `material.dart` kütüphanesini** kullanan temel seviye mobil ürün kataloğu uygulamasıdır. Harici bir üçüncü parti paket içermez.
 
+- **GitHub Deposu**: https://github.com/ecarmu/software_persona_projects/tree/main/mobil_uygulama/mini_katalog
+
 ## Proje Özeti
 
 Uygulama; eğitim haftası boyunca hedeflenen temel Flutter kazanımlarını tek bir bütünleşik projede bir araya getirir:

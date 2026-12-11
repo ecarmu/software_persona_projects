@@ -3,6 +3,7 @@
 Web Geliştirme; JavaScript Proje Yönergesi kapsamında geliştirilmiş, **React 19**, **TypeScript**, **Vite**, **Tailwind CSS** ve **LocalStorage** tabanlı modern TODO / Görev Yönetimi uygulamasıdır.
 
 - **Canlı Demo (Netlify)**: https://taskflow-todo-arda.netlify.app
+- **GitHub Deposu**: https://github.com/ecarmu/software_persona_projects/tree/main/web_gelistirme/taskflow-todo
 
 ## Özellikler (Tam CRUD + Kalıcı Veri)
 
